@@ -1,8 +1,6 @@
-﻿# Fortnite Blueprint Only
+# Fortnite Blueprint Only
 
-Unreal Engine 5.1. Blueprint only.
-
-Released by [99 Studios](https://99-studios.com) (Sherif Hany / Sheriff99yt) so people can **test and study** the project. **This is not a usable template** and not a starter kit you drop into a new game.
+An **unVaulted** Unreal Engine 5.1 Blueprint-only project: old work pulled out of the vault and published by Sherif Hany (Sheriff99yt) so people can **test and study** it. **This is not a usable template** and not a starter kit you drop into a new game.
 
 Open it in UE 5.1, run the test map, and read the Blueprints.
 
@@ -51,6 +49,6 @@ Open `PaintBallFight.uproject` with UE 5.1.
 
 This archive is shared for study. Confirm licensing for **Advanced Locomotion V3** and any marketplace content before you redistribute a fork.
 
-## Studio
+## Credit
 
-[99-studios.com](https://99-studios.com)
+Sherif Hany / Sheriff99yt
